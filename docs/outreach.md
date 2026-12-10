@@ -80,6 +80,7 @@ Nicolò Giacomini, Débora Pina, Rosa M. Badia, Raül Sirvent (2026):
 **Interoperable Performance Prediction through Standardized Metadata Capture and Analysis**.  
 _Proceedings of the SC '26 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis (WORKS 2026)_, Chicago, IL, USA.  
 <https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097>
+[[slides](https://doi.org/10.5281/zenodo.24827698)]
 
 Caroline Ott, Kevin Schneider, Heinrich Lukas Weil, Florian Wetzels, David Zimmer, Christoph Garth, Timo Mühlhaus (2026):  
 **Fusion of computational and experimental provenance in RO-Crate**.  
